@@ -8,7 +8,7 @@ const navigateToGithub = () => {
 }
 
 const navigateToLinkedin = () => {
-  window.open("https://www.linkedin.com/in/christine-miaekivi-b17980331/", "_blank")
+  window.open("https://www.linkedin.com/in/christine-miaekivi/", "_blank")
 }
 </script>
 
